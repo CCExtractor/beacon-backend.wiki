@@ -51,6 +51,8 @@ Of course use the actual EC2 instance ID.
 
 **Questions**
 - Where is that JWT_SECRET used?
+- How do we connect this to our own domain?
+- How do we connect the frontend with this backend?
 
 **TO-DO**
 - We haven't hardened the connection to the DB, it's still any IPs
