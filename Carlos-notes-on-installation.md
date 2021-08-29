@@ -5,13 +5,13 @@ This page should server as the basis for proper documentation and a decent insta
 Repo URL: https://github.com/CCExtractor/beacon-backend
 
 **Locally you will need this installed:**
-serverless : https://www.serverless.com/framework/docs/providers/aws/guide/installation/ (note - most links are broken in the docs)
+- serverless : https://www.serverless.com/framework/docs/providers/aws/guide/installation/ (note - most links are broken in the docs)
 
 
 **You will need accounts in the following places:**
-mongodb.com
-AWS
-redis.com
+- mongodb.com
+- AWS
+- redis.com
 
 **Also you will need**
 A SSH keypair (which you probably do already, you can just use your usual public key)
