@@ -14,8 +14,8 @@ Repo URL: https://github.com/CCExtractor/beacon-backend
 - redis.com
 
 **Also you will need**
-A SSH keypair (which you probably do already, you can just use your usual public key)
-A subdomain or domain you can use, unless you're really cheap
+- A SSH keypair (which you probably do already, you can just use your usual public key)
+- A subdomain or domain you can use, unless you're really cheap
 
 **Walk through (order could be improved)**
 - In mongoDB, create an atlas cluster : https://www.mongodb.com/cloud/atlas , then create a database and a user that can connect to it. Make a note of the DB name, the user name, the user password. 
