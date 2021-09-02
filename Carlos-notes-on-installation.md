@@ -64,7 +64,7 @@ Of course use the actual EC2 instance ID.
 **Troubleshooting (places to look for problems)**
 AWS console -> Lambda -> function name should be apollo-lambda-dev-graphql -> Monitor -> logs → view logs on cloudwatch
 
-This will have logs in groups based on times that can be accessed to view the actual logged messages and errors.
+This will have logs in groups of logstreams based on times that can be accessed to view the actual logged messages and errors.
 
 
 
