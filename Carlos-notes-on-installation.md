@@ -62,7 +62,9 @@ Of course use the actual EC2 instance ID.
 - Probably broken: We stopped the EC2 instance but since we don't have a startup script nothing will happen when it's launched.
 
 **Troubleshooting (places to look for problems)**
-AWS console -> Lambda -> function name should be apollo-lambda-dev-graphql -> Monitor -> logs
+AWS console -> Lambda -> function name should be apollo-lambda-dev-graphql -> Monitor -> logs → view logs on cloudwatch
+
+This will have logs in groups based on times that can be accessed to view the actual logged messages and errors.
 
 
 
